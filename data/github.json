@@ -1,23 +1,14 @@
 {
   "user": "darup67",
-  "generated_at": "2026-11-30T08:18:52.130Z",
+  "generated_at": "2026-12-01T01:59:23.673Z",
   "repos": [
-    {
-      "name": "coin-launch-agent",
-      "description": "Read-only watcher: new/graduated Solana+Base coins reaching a market-cap threshold within 4h, plus Coinbase listings",
-      "url": "https://github.com/darup67/coin-launch-agent",
-      "language": "Python",
-      "stars": 1,
-      "pushed_at": "2026-11-30T08:08:18Z",
-      "last_commit": null
-    },
     {
       "name": "market-lab",
       "description": "Durable capture of expiring market data - Kalshi 15m contracts and CME futures - and tests over it",
       "url": "https://github.com/darup67/market-lab",
       "language": "Python",
       "stars": 1,
-      "pushed_at": "2026-11-30T08:02:11Z",
+      "pushed_at": "2026-12-01T01:30:10Z",
       "last_commit": null
     },
     {
@@ -26,7 +17,16 @@
       "url": "https://github.com/darup67/trade-core",
       "language": "JavaScript",
       "stars": 1,
-      "pushed_at": "2026-11-30T05:06:29Z",
+      "pushed_at": "2026-12-01T01:06:42Z",
+      "last_commit": null
+    },
+    {
+      "name": "coin-launch-agent",
+      "description": "Read-only watcher: new/graduated Solana+Base coins reaching a market-cap threshold within 4h, plus Coinbase listings",
+      "url": "https://github.com/darup67/coin-launch-agent",
+      "language": "Python",
+      "stars": 1,
+      "pushed_at": "2026-11-30T08:08:18Z",
       "last_commit": null
     },
     {
