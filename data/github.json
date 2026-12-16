@@ -1,6 +1,6 @@
 {
   "user": "darup67",
-  "generated_at": "2026-12-11T15:02:24.515Z",
+  "generated_at": "2026-12-16T08:31:59.549Z",
   "repos": [
     {
       "name": "market-lab",
@@ -8,16 +8,7 @@
       "url": "https://github.com/darup67/market-lab",
       "language": "Python",
       "stars": 1,
-      "pushed_at": "2026-12-11T00:30:05Z",
-      "last_commit": null
-    },
-    {
-      "name": "trade-core",
-      "description": "Shared market-data store, signal ledger and cost/regime models for the trading tools",
-      "url": "https://github.com/darup67/trade-core",
-      "language": "JavaScript",
-      "stars": 1,
-      "pushed_at": "2026-12-10T21:06:39Z",
+      "pushed_at": "2026-12-16T08:30:05Z",
       "last_commit": null
     },
     {
@@ -26,7 +17,16 @@
       "url": "https://github.com/darup67/coin-launch-agent",
       "language": "Python",
       "stars": 1,
-      "pushed_at": "2026-12-10T01:31:27Z",
+      "pushed_at": "2026-12-16T08:08:20Z",
+      "last_commit": null
+    },
+    {
+      "name": "trade-core",
+      "description": "Shared market-data store, signal ledger and cost/regime models for the trading tools",
+      "url": "https://github.com/darup67/trade-core",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushed_at": "2026-12-16T06:06:38Z",
       "last_commit": null
     },
     {
