@@ -1,6 +1,6 @@
 {
   "user": "darup67",
-  "generated_at": "2026-12-16T08:31:59.549Z",
+  "generated_at": "2026-12-16T21:02:46.419Z",
   "repos": [
     {
       "name": "market-lab",
@@ -8,7 +8,16 @@
       "url": "https://github.com/darup67/market-lab",
       "language": "Python",
       "stars": 1,
-      "pushed_at": "2026-12-16T08:30:05Z",
+      "pushed_at": "2026-12-16T21:02:10Z",
+      "last_commit": null
+    },
+    {
+      "name": "trade-core",
+      "description": "Shared market-data store, signal ledger and cost/regime models for the trading tools",
+      "url": "https://github.com/darup67/trade-core",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushed_at": "2026-12-16T18:07:00Z",
       "last_commit": null
     },
     {
@@ -18,15 +27,6 @@
       "language": "Python",
       "stars": 1,
       "pushed_at": "2026-12-16T08:08:20Z",
-      "last_commit": null
-    },
-    {
-      "name": "trade-core",
-      "description": "Shared market-data store, signal ledger and cost/regime models for the trading tools",
-      "url": "https://github.com/darup67/trade-core",
-      "language": "JavaScript",
-      "stars": 1,
-      "pushed_at": "2026-12-16T06:06:38Z",
       "last_commit": null
     },
     {
