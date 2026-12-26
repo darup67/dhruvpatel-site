@@ -1,6 +1,6 @@
 {
   "user": "darup67",
-  "generated_at": "2026-12-25T22:52:43.212Z",
+  "generated_at": "2026-12-26T05:50:47.512Z",
   "repos": [
     {
       "name": "market-lab",
@@ -8,7 +8,7 @@
       "url": "https://github.com/darup67/market-lab",
       "language": "Python",
       "stars": 1,
-      "pushed_at": "2026-12-25T22:02:12Z",
+      "pushed_at": "2026-12-26T05:02:12Z",
       "last_commit": null
     },
     {
@@ -17,8 +17,21 @@
       "url": "https://github.com/darup67/trade-core",
       "language": "JavaScript",
       "stars": 1,
-      "pushed_at": "2026-12-25T18:48:15Z",
+      "pushed_at": "2026-12-26T01:06:40Z",
       "last_commit": null
+    },
+    {
+      "name": "jev-client",
+      "description": "Shared Typesafe judgement client used by zillow-agent and coin-launch-agent",
+      "url": "https://github.com/darup67/jev-client",
+      "language": "Python",
+      "stars": 1,
+      "pushed_at": "2026-12-25T23:12:21Z",
+      "last_commit": {
+        "message": "Block paused desks' callers, keep jev-markets-stocks open",
+        "date": "2026-12-25T23:12:19Z",
+        "url": "https://github.com/darup67/jev-client/commit/5041c740bde135ae22c3a165d23abffd381fb883"
+      }
     },
     {
       "name": "coin-launch-agent",
@@ -40,19 +53,6 @@
         "message": "Zillow dashboard: serve the heatmap app icon (used by Jev One)",
         "date": "2026-11-13T18:35:06Z",
         "url": "https://github.com/darup67/zillow_agent_v1/commit/e3341ddce0d5d172c611cf5404c8802c59735d4a"
-      }
-    },
-    {
-      "name": "jev-client",
-      "description": "Shared Typesafe judgement client used by zillow-agent and coin-launch-agent",
-      "url": "https://github.com/darup67/jev-client",
-      "language": "Python",
-      "stars": 1,
-      "pushed_at": "2026-12-16T21:41:11Z",
-      "last_commit": {
-        "message": "Switch Jev pin to jev-1.14.0; cache never serves another model's answer",
-        "date": "2026-11-10T16:49:44Z",
-        "url": "https://github.com/darup67/jev-client/commit/6190c484fc424a77dc0c6f9695f39fdae426b89a"
       }
     },
     {
