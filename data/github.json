@@ -1,6 +1,6 @@
 {
   "user": "darup67",
-  "generated_at": "2026-12-26T05:50:47.512Z",
+  "generated_at": "2026-12-26T12:59:39.080Z",
   "repos": [
     {
       "name": "market-lab",
@@ -8,7 +8,16 @@
       "url": "https://github.com/darup67/market-lab",
       "language": "Python",
       "stars": 1,
-      "pushed_at": "2026-12-26T05:02:12Z",
+      "pushed_at": "2026-12-26T12:02:11Z",
+      "last_commit": null
+    },
+    {
+      "name": "coin-launch-agent",
+      "description": "Read-only watcher: new/graduated Solana+Base coins reaching a market-cap threshold within 4h, plus Coinbase listings",
+      "url": "https://github.com/darup67/coin-launch-agent",
+      "language": "Python",
+      "stars": 1,
+      "pushed_at": "2026-12-26T08:07:15Z",
       "last_commit": null
     },
     {
@@ -17,7 +26,7 @@
       "url": "https://github.com/darup67/trade-core",
       "language": "JavaScript",
       "stars": 1,
-      "pushed_at": "2026-12-26T01:06:40Z",
+      "pushed_at": "2026-12-26T07:06:55Z",
       "last_commit": null
     },
     {
@@ -32,15 +41,6 @@
         "date": "2026-12-25T23:12:19Z",
         "url": "https://github.com/darup67/jev-client/commit/5041c740bde135ae22c3a165d23abffd381fb883"
       }
-    },
-    {
-      "name": "coin-launch-agent",
-      "description": "Read-only watcher: new/graduated Solana+Base coins reaching a market-cap threshold within 4h, plus Coinbase listings",
-      "url": "https://github.com/darup67/coin-launch-agent",
-      "language": "Python",
-      "stars": 1,
-      "pushed_at": "2026-12-25T18:37:36Z",
-      "last_commit": null
     },
     {
       "name": "zillow_agent_v1",
