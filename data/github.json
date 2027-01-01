@@ -1,23 +1,32 @@
 {
   "user": "darup67",
-  "generated_at": "2027-01-01T06:51:16.391Z",
+  "generated_at": "2027-01-01T19:50:43.040Z",
   "repos": [
-    {
-      "name": "trade-core",
-      "description": "Shared market-data store, signal ledger and cost/regime models for the trading tools",
-      "url": "https://github.com/darup67/trade-core",
-      "language": "JavaScript",
-      "stars": 1,
-      "pushed_at": "2027-01-01T06:06:45Z",
-      "last_commit": null
-    },
     {
       "name": "market-lab",
       "description": "Durable capture of expiring market data - Kalshi 15m contracts and CME futures - and tests over it",
       "url": "https://github.com/darup67/market-lab",
       "language": "Python",
       "stars": 1,
-      "pushed_at": "2027-01-01T06:02:13Z",
+      "pushed_at": "2027-01-01T19:02:10Z",
+      "last_commit": null
+    },
+    {
+      "name": "trade-core",
+      "description": "Shared market-data store, signal ledger and cost/regime models for the trading tools",
+      "url": "https://github.com/darup67/trade-core",
+      "language": "JavaScript",
+      "stars": 1,
+      "pushed_at": "2027-01-01T18:07:06Z",
+      "last_commit": null
+    },
+    {
+      "name": "coin-launch-agent",
+      "description": "Read-only watcher: new/graduated Solana+Base coins reaching a market-cap threshold within 4h, plus Coinbase listings",
+      "url": "https://github.com/darup67/coin-launch-agent",
+      "language": "Python",
+      "stars": 1,
+      "pushed_at": "2027-01-01T08:07:19Z",
       "last_commit": null
     },
     {
@@ -32,15 +41,6 @@
         "date": "2026-12-31T15:02:04Z",
         "url": "https://github.com/darup67/jev-client/commit/d4bdec721d879bd3eefe7a83694dfa749ebcc487"
       }
-    },
-    {
-      "name": "coin-launch-agent",
-      "description": "Read-only watcher: new/graduated Solana+Base coins reaching a market-cap threshold within 4h, plus Coinbase listings",
-      "url": "https://github.com/darup67/coin-launch-agent",
-      "language": "Python",
-      "stars": 1,
-      "pushed_at": "2026-12-31T08:07:19Z",
-      "last_commit": null
     },
     {
       "name": "zillow_agent_v1",
